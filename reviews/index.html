@@ -87,7 +87,7 @@ footer{font-size:12.5px;color:var(--muted)}
 <header>
   <span class="eyebrow">Anveshan · D2C · Judge.me</span>
   <h1>Review Dashboard</h1>
-  <p class="sub">All <span class="num" id="total"></span> Judge.me reviews received from <span id="range"></span>, sorted into three buckets. <span class="num" id="newc"></span> arrived since the last refresh on 2 Dec (08:53) and are tagged New. Highly critical means food safety, purity, non-delivery, churn or abuse. Moderate means a fixable service or quality gripe. Generic means no actionable complaint.</p>
+  <p class="sub">All <span class="num" id="total"></span> Judge.me reviews received from <span id="range"></span>, sorted into three buckets. <span class="num" id="newc"></span> arrived since the last refresh on 3 Dec (08:53) and are tagged New. Highly critical means food safety, purity, non-delivery, churn or abuse. Moderate means a fixable service or quality gripe. Generic means no actionable complaint.</p>
 </header>
 
 <section class="buckets" id="buckets"></section>
@@ -118,11 +118,18 @@ footer{font-size:12.5px;color:var(--muted)}
   <div class="list" id="list"></div>
 </section>
 
-<footer>Source: Judge.me review notifications, Sep 15 – Dec 3, 2026 (last refreshed 3 Dec 2026). Customer names are shortened to initials and order numbers are removed. "Picked up" means the CX team replied internally on the review. Review text is cut where Judge.me's email preview cuts it. Classification by Claude from the review text and rating.</footer>
+<footer>Source: Judge.me review notifications, Sep 15 – Dec 4, 2026 (last refreshed 4 Dec 2026). Customer names are shortened to initials and order numbers are removed. "Picked up" means the CX team replied internally on the review. Review text is cut where Judge.me's email preview cuts it. Classification by Claude from the review text and rating.</footer>
 </div>
 
 <script>
 const RAW = [
+["2026-12-04T02:07:02Z","A. R.",3,"Cold-Pressed Khapli Atta","","Good","G","Positive text, low star (mis-tap)","",0,1],
+["2026-12-03T17:37:08Z","P. C.",1,"Anveshan","","Bad product — I received gym [likely ghee] with lot of foam inside","H","Food safety / off taste-smell","",0,0],
+["2026-12-03T17:30:19Z","V.",1,"Khapli Multigrain Atta","","Worst Service — The bags were bitten by rat, if you cant service properly dont enter into this service","H","Damaged / unsafe packaging","",0,1],
+["2026-12-03T15:29:39Z","B. R.",1,"Khapli Multigrain Atta","","Unreliable courier — It is very unfortunate that my order had been sent through Delhivery Courier. They are","M","Delivery delay / courier","",0,1],
+["2026-12-03T11:30:33Z","N. D.",1,"Anveshan","","Worst experience — I will not recommend any person due to your courier agency","M","Delivery delay / courier","",0,0],
+["2026-12-03T11:22:07Z","H. S.",1,"Cold-Pressed Yellow Mustard Oil","","The taste is not upto the mark. I was used many other mustard oil but here the taste","M","Taste / aroma below expectation","",0,1],
+["2026-12-03T11:16:02Z","A.",1,"Khapli Multigrain Atta","","","G","No comment","",0,1],
 ["2026-12-03T02:43:44Z","P.",1,"A2 Desi Cow Ghee","","No response — pathetic service","H","Complaint handling failure","",0,1],
 ["2026-12-02T15:48:27Z","R. M.",1,"Khapli Multigrain Atta","","This product is very good. Now I want to purchase again.","G","Positive text, low star (mis-tap)","",0,1],
 ["2026-12-02T10:18:12Z","Customer",1,"Jaggery Powder Combo","","","G","No comment","",0,1],
@@ -593,7 +600,7 @@ const RAW = [
 ["2026-09-15T14:25:02Z","K. J.",2,"Cold-Pressed Groundnut Oil","","One bottle was leaking","M","Packaging","",0,1],
 ["2026-09-15T12:49:57Z","S. A.",1,"Wild Forest Honey","","Very good product, very nice, I am very happy","G","Positive text, low star (mis-tap)","",0,1]
 ];
-const NEW = "2026-12-01T18:52:03Z";
+const NEW = "2026-12-03T02:43:44Z";
 const B = {H:{name:"Highly critical",cls:"crit"},M:{name:"Moderate",cls:"mod"},G:{name:"Generic",cls:"gen"}};
 const R = RAW.map(r=>({ts:r[0],name:r[1],stars:r[2],product:r[3],order:r[4],text:r[5],b:r[6],theme:r[7],thread:r[8],picked:!!r[9],verified:!!r[10]}));
 const fmt = ts => new Date(ts).toLocaleDateString("en-IN",{day:"numeric",month:"short",timeZone:"Asia/Kolkata"});
