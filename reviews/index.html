@@ -87,7 +87,7 @@ footer{font-size:12.5px;color:var(--muted)}
 <header>
   <span class="eyebrow">Anveshan · D2C · Judge.me</span>
   <h1>Review Dashboard</h1>
-  <p class="sub">All <span class="num" id="total"></span> Judge.me reviews received from <span id="range"></span>, sorted into three buckets. <span class="num" id="newc"></span> arrived since the last refresh on 6 Dec (08:53) and are tagged New. Highly critical means food safety, purity, non-delivery, churn or abuse. Moderate means a fixable service or quality gripe. Generic means no actionable complaint.</p>
+  <p class="sub">All <span class="num" id="total"></span> Judge.me reviews received from <span id="range"></span>, sorted into three buckets. <span class="num" id="newc"></span> arrived since the last refresh on 7 Dec (08:53) and are tagged New. Highly critical means food safety, purity, non-delivery, churn or abuse. Moderate means a fixable service or quality gripe. Generic means no actionable complaint.</p>
 </header>
 
 <section class="buckets" id="buckets"></section>
@@ -118,11 +118,15 @@ footer{font-size:12.5px;color:var(--muted)}
   <div class="list" id="list"></div>
 </section>
 
-<footer>Source: Judge.me review notifications, Sep 15 – Dec 7, 2026 (last refreshed 7 Dec 2026, 08:53 IST). Customer names are shortened to initials and order numbers are removed. "Picked up" means the CX team replied internally on the review. Review text is cut where Judge.me's email preview cuts it. Classification by Claude from the review text and rating.</footer>
+<footer>Source: Judge.me review notifications, Sep 15 – Dec 8, 2026 (last refreshed 8 Dec 2026, 08:52 IST). Customer names are shortened to initials and order numbers are removed. "Picked up" means the CX team replied internally on the review. Review text is cut where Judge.me's email preview cuts it. Classification by Claude from the review text and rating.</footer>
 </div>
 
 <script>
 const RAW = [
+["2026-12-08T02:45:40Z","D. A.",1,"A2 Desi Cow Ghee","","Nice product orignal test — My family loved desi cow ghee specialy from Anveshan product as","G","Positive text, low star (mis-tap)","",0,1],
+["2026-12-07T09:52:41Z","C. S.",1,"Everyday Oils for Every Dish","","","G","No comment","",0,1],
+["2026-12-07T09:08:10Z","A. T.",1,"A2 Desi Cow Ghee","","There is something off with the ghee, To make it reduce water content we boined the ghee and it turned","H","Purity / authenticity","",0,1],
+["2026-12-07T07:54:14Z","V. Y.",1,"A2 Desi Cow Ghee","","Not to mark service — Ordered 17th Nov/ reorder on1dec of same order till now it is not received.","H","Non-delivery / wrong item","",0,1],
 ["2026-12-07T02:35:16Z","N. J.",1,"Cold-Pressed Groundnut Oil","","Response — Good quality ground nut oil","G","Positive text, low star (mis-tap)","",0,1],
 ["2026-12-07T00:28:00Z","S.",2,"Khapli 5KG Multigrain Atta","","","G","No comment","",0,1],
 ["2026-12-06T18:25:13Z","S. J.",1,"A2 Desi Cow Ghee","","Poor Delivery — Not interested as Rosier is more better and also committed delivery","M","Delivery delay / courier","",0,1],
@@ -610,7 +614,7 @@ const RAW = [
 ["2026-09-15T14:25:02Z","K. J.",2,"Cold-Pressed Groundnut Oil","","One bottle was leaking","M","Packaging","",0,1],
 ["2026-09-15T12:49:57Z","S. A.",1,"Wild Forest Honey","","Very good product, very nice, I am very happy","G","Positive text, low star (mis-tap)","",0,1]
 ];
-const NEW = "2026-12-05T16:01:49Z";
+const NEW = "2026-12-07T02:35:16Z";
 const B = {H:{name:"Highly critical",cls:"crit"},M:{name:"Moderate",cls:"mod"},G:{name:"Generic",cls:"gen"}};
 const R = RAW.map(r=>({ts:r[0],name:r[1],stars:r[2],product:r[3],order:r[4],text:r[5],b:r[6],theme:r[7],thread:r[8],picked:!!r[9],verified:!!r[10]}));
 const fmt = ts => new Date(ts).toLocaleDateString("en-IN",{day:"numeric",month:"short",timeZone:"Asia/Kolkata"});
