@@ -87,7 +87,7 @@ footer{font-size:12.5px;color:var(--muted)}
 <header>
   <span class="eyebrow">Anveshan · D2C · Judge.me</span>
   <h1>Review Dashboard</h1>
-  <p class="sub">All <span class="num" id="total"></span> Judge.me reviews received from <span id="range"></span>, sorted into three buckets. <span class="num" id="newc"></span> arrived since the last refresh on 21 Dec (08:52) and are tagged New. Highly critical means food safety, purity, non-delivery, churn or abuse. Moderate means a fixable service or quality gripe. Generic means no actionable complaint.</p>
+  <p class="sub">All <span class="num" id="total"></span> Judge.me reviews received from <span id="range"></span>, sorted into three buckets. <span class="num" id="newc"></span> arrived since the last refresh on 22 Dec (08:53) and are tagged New. Highly critical means food safety, purity, non-delivery, churn or abuse. Moderate means a fixable service or quality gripe. Generic means no actionable complaint.</p>
 </header>
 
 <section class="buckets" id="buckets"></section>
@@ -118,11 +118,13 @@ footer{font-size:12.5px;color:var(--muted)}
   <div class="list" id="list"></div>
 </section>
 
-<footer>Source: Judge.me review notifications, Sep 15 – Dec 21, 2026 (last refreshed 22 Dec 2026). Customer names are shortened to initials and order numbers are removed. "Picked up" means the CX team replied internally on the review. Review text is cut where Judge.me's email preview cuts it. Classification by Claude from the review text and rating.</footer>
+<footer>Source: Judge.me review notifications, Sep 15 – Dec 23, 2026 (last refreshed 23 Dec 2026). Customer names are shortened to initials and order numbers are removed. "Picked up" means the CX team replied internally on the review. Review text is cut where Judge.me's email preview cuts it. Classification by Claude from the review text and rating.</footer>
 </div>
 
 <script>
-const RAW = [["2026-12-21T17:52:41Z", "A. M.", 1, "Bilona-Churned Desi Buffalo Ghee", "", "Buffalo ghee — Ghatiya quality. I didn't expected.", "M", "Other / unclear complaint", "", 0, 1],
+const RAW = [["2026-12-23T02:11:38Z", "D. K.", 1, "Extra Virgin Olive Oil", "", "Excellent — Excellent", "G", "Positive text, low star (mis-tap)", "", 0, 1],
+["2026-12-22T04:47:07Z", "S. S.", 1, "Cold-Pressed Yellow Mustard Oil", "", "very nice product should try", "G", "Positive text, low star (mis-tap)", "", 0, 1],
+["2026-12-21T17:52:41Z", "A. M.", 1, "Bilona-Churned Desi Buffalo Ghee", "", "Buffalo ghee — Ghatiya quality. I didn't expected.", "M", "Other / unclear complaint", "", 0, 1],
 ["2026-12-21T11:16:33Z", "C.", 3, "DRY FRUIT PAAK TIN CAN", "", "Not upto the mark — I found there was some smell (not ghee) while chewing (updated review, 3★ unchanged)", "H", "Food safety / off taste-smell", "", 0, 1],
 ["2026-12-18T08:46:56Z", "M. S.", 1, "Anveshan", "", "Delivery service is very — Delivery service is very bad", "M", "Delivery delay / courier", "", 0, 0],
 ["2026-12-18T06:51:10Z", "D. A.", 3, "Khapli Multigrain Atta", "", "Though atta was good but availability and pricing is abig issue (updated from 1★ to 3★)", "M", "Price vs value", "", 0, 1],
@@ -160,7 +162,7 @@ const RAW = [["2026-12-21T17:52:41Z", "A. M.", 1, "Bilona-Churned Desi Buffalo G
 ["2026-12-09T12:19:51Z", "M. S.", 1, "Cold-Pressed Black Sesame Oil", "", "", "G", "No comment", "", 0, 1],
 ["2026-12-09T11:26:35Z", "P. D.", 1, "Cold-Pressed Black Mustard Oil", "", "", "G", "No comment", "", 0, 1],
 ["2026-12-09T09:58:14Z", "A. P.", 1, "Anveshan", "", "Didn't receive one item and it's took more than one month to", "H", "Non-delivery / wrong item", "", 0, 0],
-["2026-12-08T19:13:08Z", "R.", 1, "Cold-Pressed Sunflower Oil", "", "Worst Quality — Worst Quality", "M", "Other / unclear complaint", "", 0, 1],
+["2026-12-08T19:13:08Z", "R. K.", 1, "Cold-Pressed Sunflower Oil", "", "Worst Quality — Worst Quality", "M", "Other / unclear complaint", "", 0, 1],
 ["2026-12-08T16:51:19Z", "A.", 3, "Extra Virgin Olive Oil", "", "Maintain your company reputation. — I have bought this product in Rs 788 but a week after it's price", "M", "Price vs value", "", 0, 1],
 ["2026-12-08T15:28:32Z", "D. P.", 2, "Khapli Multigrain Atta", "", "Found it meetha like maida", "M", "Taste / aroma below expectation", "", 0, 1],
 ["2026-12-08T11:23:03Z", "H. S.", 2, "Jaggery Powder Combo", "", "jaggery powder — The jaggery powder is much better of two brothers then yours", "M", "Taste / aroma below expectation", "", 0, 1],
@@ -304,12 +306,12 @@ const RAW = [["2026-12-21T17:52:41Z", "A. M.", 1, "Bilona-Churned Desi Buffalo G
 ["2026-11-19T11:29:28Z", "A. J.", 1, "A2 Desi Cow Ghee", "", "Please give my refund back — still waiting for the refund after a month", "H", "Complaint handling failure", "", 0, 1],
 ["2026-11-19T08:36:25Z", "P. S.", 1, "Cold-Pressed Groundnut Oil", "", "", "G", "No comment", "", 0, 1],
 ["2026-11-19T07:59:48Z", "U. M.", 2, "Cold-Pressed Groundnut Oil", "", "", "G", "No comment", "", 0, 1],
-["2026-11-19T06:47:22Z", "R.", 1, "Cold-Pressed Khapli Atta", "", "Excellent quality", "G", "Positive text, low star (mis-tap)", "", 0, 1],
+["2026-11-19T06:47:22Z", "R. K.", 1, "Cold-Pressed Khapli Atta", "", "Excellent quality", "G", "Positive text, low star (mis-tap)", "", 0, 1],
 ["2026-11-19T04:42:30Z", "G.", 1, "Cold-Pressed Groundnut Oil", "", "", "G", "No comment", "", 0, 1],
 ["2026-11-19T02:43:38Z", "S. B.", 1, "Cold-Pressed Sunflower Oil", "", "Till now I have not received the order — asks for an update on when it will be delivered", "H", "Non-delivery / wrong item", "", 0, 1],
 ["2026-11-19T01:44:06Z", "A. C.", 1, "A2 Gir Cow Ghee", "", "Order is not fulfilled and I am still following up for delivery", "H", "Non-delivery / wrong item", "", 0, 1],
 ["2026-11-18T22:35:13Z", "A. B.", 1, "A2 Desi Cow Ghee", "", "Delayed delivery — haven't received the ghee order placed nearly a month ago", "H", "Non-delivery / wrong item", "", 0, 1],
-["2026-11-18T18:40:13Z", "R.", 1, "Khapli Atta 5kg + Khapli Multigrain Atta 5kg — Pack of 2", "", "Good products but bad customer care and supply chain — returns and connecting with customer care is a tough job", "H", "Complaint handling failure", "", 0, 1],
+["2026-11-18T18:40:13Z", "R. K.", 1, "Khapli Atta 5kg + Khapli Multigrain Atta 5kg — Pack of 2", "", "Good products but bad customer care and supply chain — returns and connecting with customer care is a tough job", "H", "Complaint handling failure", "", 0, 1],
 ["2026-11-18T15:01:39Z", "P.", 1, "Khapli Multigrain Atta", "", "Like an oasis in a desert — family loved it, will now order on a regular basis", "G", "Positive text, low star (mis-tap)", "", 0, 1],
 ["2026-11-18T14:37:33Z", "N.", 1, "Bilona-Churned Desi Buffalo Ghee", "", "Not good — feels like ₹500/kg ghee", "M", "Price vs value", "", 0, 1],
 ["2026-11-18T14:24:14Z", "N. S.", 2, "Khapli Multigrain Atta 5kg — Pack of 2", "", "Multigrain atta 5 kg packet delivered damaged and the 275 g honey was missing", "H", "Non-delivery / wrong item", "", 0, 1],
@@ -336,7 +338,7 @@ const RAW = [["2026-12-21T17:52:41Z", "A. M.", 1, "Bilona-Churned Desi Buffalo G
 ["2026-11-17T09:09:12Z", "A. S.", 3, "Wild Forest Honey", "", "Quality average — there is no quality measure showing whether it's real wild honey or not", "M", "Product feedback (lab report request)", "", 0, 1],
 ["2026-11-17T06:54:54Z", "G. R.", 1, "Dry Fruit Paak Tin Can", "", "Order still pending since 5 Nov 2026 — asks why it hasn't been delivered till date", "H", "Non-delivery / wrong item", "", 0, 1],
 ["2026-11-17T04:59:11Z", "C. P.", 2, "A2 Gir Cow Ghee", "", "Has been using this ghee for some time and found it up to the mark", "G", "Positive text, low star (mis-tap)", "", 0, 1],
-["2026-11-17T03:39:46Z", "R.", 1, "Bilona-Churned Desi Buffalo Ghee", "", "Overpriced, fake-quality ghee — the 2.5 L felt like Dalda, not pure ghee. Complained twice by email but tickets were closed unsolved. Never buying again; tells others to check reviews first", "H", "Purity / authenticity", "", 0, 0],
+["2026-11-17T03:39:46Z", "R. K.", 1, "Bilona-Churned Desi Buffalo Ghee", "", "Overpriced, fake-quality ghee — the 2.5 L felt like Dalda, not pure ghee. Complained twice by email but tickets were closed unsolved. Never buying again; tells others to check reviews first", "H", "Purity / authenticity", "", 0, 0],
 ["2026-11-17T03:17:31Z", "P.", 1, "A2 Gir Cow Ghee", "", "Didn't find it authentic — not worth the price as we didn't find it pure", "H", "Purity / authenticity", "", 0, 1],
 ["2026-11-17T03:17:29Z", "S. D.", 1, "Cold-Pressed Groundnut Oil", "", "Poor packaging", "M", "Packaging", "", 0, 1],
 ["2026-11-17T02:44:37Z", "P. D.", 1, "Cold-Pressed Groundnut Oil", "", "No delivery — Xpressbees doesn't attempt door delivery but marks it 'delivery not done'. Not received even after 3 weeks; asks to change the delivery agency", "H", "Non-delivery / wrong item", "", 0, 1],
@@ -347,7 +349,7 @@ const RAW = [["2026-12-21T17:52:41Z", "A. M.", 1, "Bilona-Churned Desi Buffalo G
 ["2026-11-16T13:25:45Z", "D.", 1, "A2 Desi Cow Ghee", "", "", "G", "No comment", "", 0, 1],
 ["2026-11-16T13:14:01Z", "V. A.", 1, "Cold-Pressed Black Mustard Oil", "", "Delivery issue — unpredictable delivery despite a stated delivery date", "M", "Delivery delay / courier", "", 0, 1],
 ["2026-11-16T10:59:01Z", "H.", 1, "Cold-Pressed Khapli Atta", "", "Atta was infested; customer support very bad, response time too long, taking forever to exchange it for a fresh batch", "H", "Food safety / off taste-smell", "", 0, 1],
-["2026-11-16T07:35:03Z", "R.", 1, "Cold-Pressed Groundnut Oil", "", "Best choice — quality-wise it is good and worth it", "G", "Positive text, low star (mis-tap)", "", 0, 1],
+["2026-11-16T07:35:03Z", "R. K.", 1, "Cold-Pressed Groundnut Oil", "", "Best choice — quality-wise it is good and worth it", "G", "Positive text, low star (mis-tap)", "", 0, 1],
 ["2026-11-16T07:32:21Z", "N. O.", 3, "Khapli Multigrain Atta", "", "", "G", "No comment", "", 0, 1],
 ["2026-11-16T06:11:11Z", "A. B.", 1, "Cold-Pressed Groundnut Oil", "", "The oil has a stale smell — returning the 2nd packed box of groundnut oil", "H", "Food safety / off taste-smell", "", 0, 1],
 ["2026-11-16T05:55:13Z", "R.", 3, "Wild Forest Honey", "", "Quality not consistent — first purchase was good, but the Diwali-offer batch was not", "M", "Batch inconsistency (repeat buyer)", "", 0, 1],
@@ -364,7 +366,7 @@ const RAW = [["2026-12-21T17:52:41Z", "A. M.", 1, "Bilona-Churned Desi Buffalo G
 ["2026-11-15T08:53:39Z", "S. S.", 2, "A2 Gir Cow Ghee", "", "Good taste comes from purity", "M", "Other / unclear complaint", "", 0, 1],
 ["2026-11-15T08:34:16Z", "A. G.", 1, "Cold-Pressed Groundnut Oil", "", "Pathetic delivery service — you never fulfilled my order. Twice it was cancelled.", "H", "Non-delivery / wrong item", "", 0, 1],
 ["2026-11-15T08:09:52Z", "S. D.", 1, "Cold-Pressed Groundnut Oil", "", "Ordered a 15L oil can, never delivered. Almost a month of daily 'out for delivery' then 'delivery failed'. Will never recommend buying from the website…", "H", "Non-delivery / wrong item", "", 0, 1],
-["2026-11-15T07:49:25Z", "R.", 1, "Wild Forest Honey", "", "Excellent", "G", "Positive text, low star (mis-tap)", "", 0, 1],
+["2026-11-15T07:49:25Z", "R. K.", 1, "Wild Forest Honey", "", "Excellent", "G", "Positive text, low star (mis-tap)", "", 0, 1],
 ["2026-11-15T07:00:24Z", "S.", 3, "Bilona-Churned Desi Buffalo Ghee", "", "", "G", "No comment", "", 0, 1],
 ["2026-11-15T05:54:33Z", "A. P.", 3, "A2 Desi Cow Ghee", "", "Ghee — average, don't know about purity", "M", "Taste / aroma below expectation", "", 0, 1],
 ["2026-11-14T18:05:32Z", "A. P.", 1, "Bilona-Churned Desi Buffalo Ghee", "", "Received damaged ghee bottle — no answer, no refund. Last 2 orders, 1 kg ghee wasted…", "H", "Damaged / unsafe packaging", "", 0, 1],
@@ -377,7 +379,7 @@ const RAW = [["2026-12-21T17:52:41Z", "A. M.", 1, "Bilona-Churned Desi Buffalo G
 ["2026-11-14T06:29:51Z", "C. S.", 1, "Bilona-Churned Desi Buffalo Ghee", "", "Quality issue — on opening the jar, a layer of yellowish ghee was floating over white-coloured ghee. It looks like the ghee is adulterated.", "H", "Purity / authenticity", "", 0, 1],
 ["2026-11-14T05:45:48Z", "S. J.", 1, "Cold-Pressed Khapli Atta", "", "Good taste — quality and taste both are good. Thanks Anveshan", "G", "Positive text, low star (mis-tap)", "", 0, 1],
 ["2026-11-14T05:20:51Z", "A. S.", 1, "Cold-Pressed Groundnut Oil", "", "Worst delivery partners — order marked fulfilled but never received even after multiple chases. \"So no more Anveshan now.\"", "H", "Non-delivery / wrong item", "", 0, 1],
-["2026-11-13T16:54:26Z", "R.", 1, "Bilona-Churned Desi Buffalo Ghee", "", "Nice product", "G", "Positive text, low star (mis-tap)", "", 0, 1],
+["2026-11-13T16:54:26Z", "R. K.", 1, "Bilona-Churned Desi Buffalo Ghee", "", "Nice product", "G", "Positive text, low star (mis-tap)", "", 0, 1],
 ["2026-11-13T16:27:17Z", "A.", 3, "A2 Gir Cow Ghee", "", "It tasted good — but is there any lab report indicating which pesticide was used, or not?", "M", "Product feedback (lab report request)", "", 0, 1],
 ["2026-11-13T14:32:43Z", "M. K.", 3, "A2 Desi Cow Ghee", "", "Quality of ghee — taste of ghee is a little bit sour", "H", "Food safety / off taste-smell", "", 0, 1],
 ["2026-11-13T13:20:39Z", "M.", 1, "A2 Gir Cow Ghee", "", "Scammed — first order (for Diwali) stuck in district 5 days, never delivered; second order low quality, reverse pickup never came; asked for refund + compensation, nobody replied. Regretting buying again from Anveshan", "H", "Complaint handling failure", "", 0, 1],
@@ -391,7 +393,7 @@ const RAW = [["2026-12-21T17:52:41Z", "A. M.", 1, "Bilona-Churned Desi Buffalo G
 ["2026-11-13T01:59:20Z", "S. M.", 2, "Cold-Pressed Groundnut Oil", "", "Oil looks to be aged — expected good oil quality but when the…", "H", "Old stock / freshness", "", 0, 1],
 ["2026-11-12T16:56:51Z", "D. J.", 1, "A2 Desi Cow Ghee", "", "", "G", "No comment", "", 0, 1],
 ["2026-11-12T11:07:15Z", "S. C.", 1, "A2 Gir Cow Ghee", "", "", "G", "No comment", "", 0, 1],
-["2026-11-12T10:23:01Z", "R.", 1, "Cold-Pressed Groundnut Oil", "", "Didn't receive the item yet", "H", "Non-delivery / wrong item", "", 0, 1],
+["2026-11-12T10:23:01Z", "R. K.", 1, "Cold-Pressed Groundnut Oil", "", "Didn't receive the item yet", "H", "Non-delivery / wrong item", "", 0, 1],
 ["2026-11-12T09:16:27Z", "P. P.", 2, "Cold-Pressed Groundnut Oil", "", "Worst product. Complicated. (updated review, 2★)", "M", "Other / unclear complaint", "", 0, 1],
 ["2026-11-12T08:04:42Z", "P.", 2, "Wild Forest Honey", "", "Great honey, smell is great, but it feels a little sweeter — as if it's sweetened", "H", "Purity / authenticity", "", 0, 1],
 ["2026-11-12T07:01:02Z", "S.", 1, "Wild Forest Honey", "", "", "G", "No comment", "", 0, 1],
@@ -400,7 +402,7 @@ const RAW = [["2026-12-21T17:52:41Z", "A. M.", 1, "Bilona-Churned Desi Buffalo G
 ["2026-11-12T02:39:46Z", "A.", 3, "Cold-Pressed Sunflower Oil", "", "5L can is difficult to pour — faulty spout, oil spills when pouring", "M", "Packaging", "", 0, 1],
 ["2026-11-12T02:25:58Z", "N. P.", 2, "Cold-Pressed Groundnut Oil", "", "Product is of good quality; only dissatisfaction is that it leaked when received", "M", "Packaging", "", 0, 1],
 ["2026-11-12T01:52:40Z", "Customer", 1, "A2 Desi Cow Ghee", "", "Oil is good — bought gingelly, coconut and groundnut oil and ghee too; all products are awesome", "G", "Positive text, low star (mis-tap)", "", 0, 1],
-["2026-11-12T01:44:54Z", "R.", 1, "A2 Desi Cow Ghee", "", "", "G", "No comment", "", 0, 1],
+["2026-11-12T01:44:54Z", "R. K.", 1, "A2 Desi Cow Ghee", "", "", "G", "No comment", "", 0, 1],
 ["2026-11-11T16:03:14Z", "B.", 1, "Bilona-Churned Desi Buffalo Ghee", "", "Bad product, worst support — received Bilona ghee with a bad smell", "H", "Food safety / off taste-smell", "", 0, 1],
 ["2026-11-11T15:49:25Z", "A. M.", 2, "Khapli Aata 5 Kg Combo Pack of 2", "", "Not sure if it's the real khapli variety — it's finely ground", "H", "Purity / authenticity", "", 0, 1],
 ["2026-11-11T12:13:04Z", "H.", 2, "Cold-Pressed Black Sesame Oil", "", "", "G", "No comment", "", 0, 1],
@@ -417,7 +419,7 @@ const RAW = [["2026-12-21T17:52:41Z", "A. M.", 1, "Bilona-Churned Desi Buffalo G
 ["2026-11-09T15:45:24Z", "N. K.", 2, "A2 Desi Cow Ghee", "", "Very average — nothing special for the price paid; not better than regular Amul or Mother Dairy ghee. No Bilona-method aroma", "M", "Price vs value", "", 0, 1],
 ["2026-11-09T05:42:37Z", "A. M.", 1, "Khapli Aata 5 Kg Combo Pack of 2", "", "Delivery issues — courier delivered the product in very poor condition and one of the packets was bitten open by rats", "H", "Damaged / unsafe packaging", "", 0, 1],
 ["2026-11-09T05:34:43Z", "G.", 1, "Cold-Pressed Groundnut Oil", "", "Ordered two 1-litre units but received only one. Multiple complaints and follow-ups, no resolution — expects reliable service from a premium-priced brand", "H", "Non-delivery / wrong item", "", 0, 1],
-["2026-11-09T04:37:10Z", "R.", 1, "Bilona-Churned Desi Buffalo Ghee", "", "Pathetic quality this time — feels more like oil than ghee. Not ordering again", "H", "Purity / authenticity", "", 0, 1],
+["2026-11-09T04:37:10Z", "R. K.", 1, "Bilona-Churned Desi Buffalo Ghee", "", "Pathetic quality this time — feels more like oil than ghee. Not ordering again", "H", "Purity / authenticity", "", 0, 1],
 ["2026-11-08T19:53:44Z", "R. S.", 3, "Cold-Pressed Groundnut Oil", "", "Your product was good but the delivery was very disappointing — if you don't work on your…", "M", "Delivery delay / courier", "", 0, 1],
 ["2026-11-08T17:07:47Z", "S. V.", 3, "Khapli Multigrain Atta", "", "Pricing is very high to afford. Taste and softness are up to the mark", "M", "Price vs value", "", 0, 1],
 ["2026-11-08T14:00:01Z", "S. S.", 3, "A2 Cow Ghee and Cold Pressed Groundnut Oil", "", "Delivery delay", "M", "Delivery delay / courier", "", 0, 1],
@@ -442,7 +444,7 @@ const RAW = [["2026-12-21T17:52:41Z", "A. M.", 1, "Bilona-Churned Desi Buffalo G
 ["2026-11-06T10:06:26Z", "C. P.", 1, "Khapli Multigrain Atta", "", "Multigrain Atta!!! Good product!!! Must try", "G", "Positive text, low star (mis-tap)", "", 0, 1],
 ["2026-11-05T17:52:06Z", "B.", 1, "Amlaprash", "", "Really loved it. Taste good, not too sweet", "G", "Positive text, low star (mis-tap)", "", 0, 1],
 ["2026-11-05T15:23:41Z", "A. P.", 1, "Anveshan (store)", "", "If you can't manage your logistics you shouldn't be taking orders. Disappointing experience", "M", "Delivery delay / courier", "", 0, 0],
-["2026-11-05T10:41:10Z", "R.", 1, "Cold-Pressed Black Mustard Oil", "", "First 1 L order felt pure, but the second (2 L) order doesn't feel pure (translated from Hindi)", "H", "Purity / authenticity", "", 0, 1],
+["2026-11-05T10:41:10Z", "R. K.", 1, "Cold-Pressed Black Mustard Oil", "", "First 1 L order felt pure, but the second (2 L) order doesn't feel pure (translated from Hindi)", "H", "Purity / authenticity", "", 0, 1],
 ["2026-11-05T09:20:09Z", "N.", 1, "Cold-Pressed Coconut Oil", "", "Great quality", "G", "Positive text, low star (mis-tap)", "", 0, 1],
 ["2026-11-05T07:14:11Z", "R. R.", 1, "A2 Gir Cow Ghee", "", "Ghee is very good and the flavour is also very nice, I like it very much", "G", "Positive text, low star (mis-tap)", "", 0, 1],
 ["2026-11-04T20:07:53Z", "S. B.", 1, "A2 Desi Cow Ghee", "", "Very worst, expensive — received the order on 16 Oct and the seal was missing, so I initiated a…", "H", "Damaged / unsafe packaging", "", 0, 1],
@@ -519,7 +521,7 @@ const RAW = [["2026-12-21T17:52:41Z", "A. M.", 1, "Bilona-Churned Desi Buffalo G
 ["2026-10-21T04:40:58Z", "S. Q.", 3, "Bilona-Churned Desi Buffalo Ghee", "", "Not good quality. First order was the best, but the 2nd order ghee is not good quality", "M", "Batch inconsistency (repeat buyer)", "", 0, 1],
 ["2026-10-20T18:35:33Z", "S.", 1, "Cold-pressed Virgin Coconut Oil", "", "Poor delivery partner — still not received 2 weeks past the delivery date; Delhivery performing poorly, unsure when items will arrive", "H", "Non-delivery / wrong item", "", 1, 1],
 ["2026-10-20T11:54:42Z", "D.", 2, "Cold-Pressed Black Mustard Oil", "", "Delivery is very bad", "M", "Delivery delay / courier", "", 0, 1],
-["2026-10-20T06:44:28Z", "R.", 1, "A2 Desi Cow Ghee", "", "Too costly, more than double the cost even after discount. Pure business on the name of purity.", "M", "Price vs value", "", 0, 0],
+["2026-10-20T06:44:28Z", "R. K.", 1, "A2 Desi Cow Ghee", "", "Too costly, more than double the cost even after discount. Pure business on the name of purity.", "M", "Price vs value", "", 0, 0],
 ["2026-10-19T14:30:39Z", "S. K.", 1, "Cold-Pressed Sunflower Oil", "", "Excellent. So natural", "G", "Positive text, low star (mis-tap)", "", 0, 1],
 ["2026-10-19T05:53:26Z", "G. K.", 1, "A2 Gir Cow Ghee", "", "Bad 👎 Not satisfied, tasteless", "M", "Taste / aroma below expectation", "", 0, 1],
 ["2026-10-19T03:40:58Z", "M. P.", 1, "Turmeric Latte Ashwagandha Mix", "", "", "G", "No comment", "", 0, 1],
@@ -596,7 +598,7 @@ const RAW = [["2026-12-21T17:52:41Z", "A. M.", 1, "Bilona-Churned Desi Buffalo G
 ["2026-10-01T04:02:46Z", "A. S.", 4, "Kashmiri Mongra Saffron", "", "", "G", "Positive", "", 0, 1],
 ["2026-10-01T03:05:31Z", "M. D.", 5, "A2 Desi Cow Ghee & Yellow Mustard Oil", "", "", "G", "Positive", "", 0, 1],
 ["2026-10-01T01:43:26Z", "S. V.", 1, "Amlaprash", "", "Good for health", "G", "Positive text, low star (mis-tap)", "", 1, 1],
-["2026-09-30T18:29:24Z", "R.", 1, "A2 Desi Cow Ghee", "", "Batch 500186 — they claim 70+ quality parameters in lab tests, but the 500ml desi cow ghee I received has…", "H", "Purity / authenticity", "", 0, 0],
+["2026-09-30T18:29:24Z", "R. K.", 1, "A2 Desi Cow Ghee", "", "Batch 500186 — they claim 70+ quality parameters in lab tests, but the 500ml desi cow ghee I received has…", "H", "Purity / authenticity", "", 0, 0],
 ["2026-09-30T17:58:10Z", "Customer", 2, "Cold-Pressed Sunflower Oil", "", "", "G", "No comment", "", 0, 1],
 ["2026-09-30T14:04:59Z", "J. J.", 1, "A2 Gir Cow Ghee", "", "Best support service. Support department is too good", "G", "Positive text, low star (mis-tap)", "", 0, 1],
 ["2026-09-29T19:42:30Z", "V.", 1, "Cold-Pressed Groundnut Oil", "", "Old manufacturing date. Anveshan, this was my last order with you", "H", "Old stock / freshness", "", 1, 1],
@@ -659,7 +661,7 @@ const RAW = [["2026-12-21T17:52:41Z", "A. M.", 1, "Bilona-Churned Desi Buffalo G
 ["2026-09-16T15:53:36Z", "A. K.", 2, "A2 Desi Cow Ghee", "", "2nd refill of cow ghee — the most recent one was not good", "M", "Batch inconsistency (repeat buyer)", "", 0, 1],
 ["2026-09-15T14:25:02Z", "K. J.", 2, "Cold-Pressed Groundnut Oil", "", "One bottle was leaking", "M", "Packaging", "", 0, 1],
 ["2026-09-15T12:49:57Z", "S. A.", 1, "Wild Forest Honey", "", "Very good product, very nice, I am very happy", "G", "Positive text, low star (mis-tap)", "", 0, 1]];
-const NEW = "2026-12-20T03:54:59Z";
+const NEW = "2026-12-21T17:52:41Z";
 const B = {H:{name:"Highly critical",cls:"crit"},M:{name:"Moderate",cls:"mod"},G:{name:"Generic",cls:"gen"}};
 const R = RAW.map(r=>({ts:r[0],name:r[1],stars:r[2],product:r[3],order:r[4],text:r[5],b:r[6],theme:r[7],thread:r[8],picked:!!r[9],verified:!!r[10]}));
 const fmt = ts => new Date(ts).toLocaleDateString("en-IN",{day:"numeric",month:"short",timeZone:"Asia/Kolkata"});
