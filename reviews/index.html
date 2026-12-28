@@ -87,7 +87,7 @@ footer{font-size:12.5px;color:var(--muted)}
 <header>
   <span class="eyebrow">Anveshan · D2C · Judge.me</span>
   <h1>Review Dashboard</h1>
-  <p class="sub">All <span class="num" id="total"></span> Judge.me reviews received from <span id="range"></span>, sorted into three buckets. <span class="num" id="newc"></span> arrived since the last refresh on 26 Dec (08:53) and are tagged New. Highly critical means food safety, purity, non-delivery, churn or abuse. Moderate means a fixable service or quality gripe. Generic means no actionable complaint.</p>
+  <p class="sub">All <span class="num" id="total"></span> Judge.me reviews received from <span id="range"></span>, sorted into three buckets. <span class="num" id="newc"></span> arrived since the last refresh on 27 Dec (08:53) and are tagged New. Highly critical means food safety, purity, non-delivery, churn or abuse. Moderate means a fixable service or quality gripe. Generic means no actionable complaint.</p>
 </header>
 
 <section class="buckets" id="buckets"></section>
@@ -118,11 +118,12 @@ footer{font-size:12.5px;color:var(--muted)}
   <div class="list" id="list"></div>
 </section>
 
-<footer>Source: Judge.me review notifications, Sep 15 – Dec 25, 2026 (last refreshed 27 Dec 2026). Customer names are shortened to initials and order numbers are removed. "Picked up" means the CX team replied internally on the review. Review text is cut where Judge.me's email preview cuts it. Classification by Claude from the review text and rating.</footer>
+<footer>Source: Judge.me review notifications, Sep 15 – Dec 27, 2026 (last refreshed 28 Dec 2026). Customer names are shortened to initials and order numbers are removed. "Picked up" means the CX team replied internally on the review. Review text is cut where Judge.me's email preview cuts it. Classification by Claude from the review text and rating.</footer>
 </div>
 
 <script>
-const RAW = [["2026-12-25T21:52:24Z","R.",2,"High Protein Atta","","Atta — Atta is good but quite expensive","M","Price vs value","",0,1],
+const RAW = [["2026-12-27T03:47:30Z","P. B.",1,"A2 Desi Cow Ghee","","Very good — Excellent smell","G","Positive text, low star (mis-tap)","",0,1],
+["2026-12-25T21:52:24Z","R.",2,"High Protein Atta","","Atta — Atta is good but quite expensive","M","Price vs value","",0,1],
 ["2026-12-25T12:32:11Z","G.",1,"Cold-Pressed Black Mustard Oil","","साइट वही दिखाता है जिसको बेचना है","M","Other / unclear complaint","",0,1],
 ["2026-12-24T18:21:04Z","Y. G.",1,"High Protein Atta","","Not happy with company — The company delivered products with a very short remaining shelf life due to…","H","Old stock / freshness","",0,1],
 ["2026-12-24T17:48:21Z","J. R.",1,"A2 Gir Cow Ghee","","Really bad smell — After delivery, when we opened it... it smell really bad like it was expired...we…","H","Food safety / off taste-smell","",0,1],
@@ -324,7 +325,7 @@ const RAW = [["2026-12-25T21:52:24Z","R.",2,"High Protein Atta","","Atta — Att
 ["2026-11-19T01:44:06Z","A. C.",1,"A2 Gir Cow Ghee","","Order is not fulfilled and I am still following up for delivery","H","Non-delivery / wrong item","",0,1],
 ["2026-11-18T22:35:13Z","A. B.",1,"A2 Desi Cow Ghee","","Delayed delivery — haven't received the ghee order placed nearly a month ago","H","Non-delivery / wrong item","",0,1],
 ["2026-11-18T18:40:13Z","R.",1,"Khapli Atta 5kg + Khapli Multigrain Atta 5kg — Pack of 2","","Good products but bad customer care and supply chain — returns and connecting with customer care is a tough job","H","Complaint handling failure","",0,1],
-["2026-11-18T15:01:39Z","P.",1,"Khapli Multigrain Atta","","Like an oasis in a desert — family loved it, will now order on a regular basis","G","Positive text, low star (mis-tap)","",0,1],
+["2026-11-18T15:01:39Z","P. -.",1,"Khapli Multigrain Atta","","Like an oasis in a desert — family loved it, will now order on a regular basis","G","Positive text, low star (mis-tap)","",0,1],
 ["2026-11-18T14:37:33Z","N.",1,"Bilona-Churned Desi Buffalo Ghee","","Not good — feels like ₹500/kg ghee","M","Price vs value","",0,1],
 ["2026-11-18T14:24:14Z","N. S.",2,"Khapli Multigrain Atta 5kg — Pack of 2","","Multigrain atta 5 kg packet delivered damaged and the 275 g honey was missing","H","Non-delivery / wrong item","",0,1],
 ["2026-11-18T11:21:17Z","T. M.",1,"A2 Desi Cow Ghee","","","G","No comment","",0,1],
@@ -568,7 +569,7 @@ const RAW = [["2026-12-25T21:52:24Z","R.",2,"High Protein Atta","","Atta — Att
 ["2026-10-11T09:40:25Z","S.",3,"Cold-Pressed Almond Oil","","Glass bottle packaging could have been better for the cost; the lid wasn't…","M","Packaging","",0,1],
 ["2026-10-11T09:34:53Z","B. T.",1,"A2 Desi Cow Ghee","","Bought the 2.5 kg dolchi 15 days ago and got black ghee. Very bad quality, old material","H","Food safety / off taste-smell","",0,0],
 ["2026-10-11T04:57:15Z","S. U.",3,"A2 Gir Cow Ghee","","Decent product but quality dithering — using Anveshan ghee for 2–3 years but I can see the…","M","Batch inconsistency (repeat buyer)","",0,1],
-["2026-10-11T04:41:45Z","K. V.",1,"A2 Desi Cow Ghee","","Ghee booked and not delivered. Blue Dart [tracking number removed]","H","Non-delivery / wrong item","",0,0],
+["2026-10-11T04:41:45Z","K. V.",1,"A2 Desi Cow Ghee","","Ghee booked and not delivered. Blue Dart AWB [removed]","H","Non-delivery / wrong item","",0,0],
 ["2026-10-10T10:43:23Z","R. G.",2,"Cold-Pressed Sunflower Oil","","Courier came on time but the oil can was torn and oil leaked","M","Packaging","",0,1],
 ["2026-10-10T09:44:14Z","G. T.",1,"A2 Gir Cow Ghee","","Worst product. It's totally fake","H","Purity / authenticity","",0,1],
 ["2026-10-10T07:37:00Z","P.",1,"Cold-Pressed Black Mustard Oil","","Poor delivery system. Very poor choice of delivery partners. Please charge us for delivery but…","M","Delivery delay / courier","",0,1],
@@ -672,7 +673,7 @@ const RAW = [["2026-12-25T21:52:24Z","R.",2,"High Protein Atta","","Atta — Att
 ["2026-09-16T23:04:47Z","N. R.",1,"Cold-Pressed Groundnut Oil","","Extremely disappointed with the way my complaint was handled. I ordered the honey and ghee…","H","Complaint handling failure","",0,1],
 ["2026-09-16T15:53:36Z","A. K.",2,"A2 Desi Cow Ghee","","2nd refill of cow ghee — the most recent one was not good","M","Batch inconsistency (repeat buyer)","",0,1],
 ["2026-09-15T14:25:02Z","K. J.",2,"Cold-Pressed Groundnut Oil","","One bottle was leaking","M","Packaging","",0,1],
-["2026-09-15T12:49:57Z","S. A.",1,"Wild Forest Honey","","Very good product, very nice, I am very happy","G","Positive text, low star (mis-tap)","",0,1]]
+["2026-09-15T12:49:57Z","S. A.",1,"Wild Forest Honey","","Very good product, very nice, I am very happy","G","Positive text, low star (mis-tap)","",0,1]];
 const NEW = "2026-12-25T21:52:24Z";
 const B = {H:{name:"Highly critical",cls:"crit"},M:{name:"Moderate",cls:"mod"},G:{name:"Generic",cls:"gen"}};
 const R = RAW.map(r=>({ts:r[0],name:r[1],stars:r[2],product:r[3],order:r[4],text:r[5],b:r[6],theme:r[7],thread:r[8],picked:!!r[9],verified:!!r[10]}));
