@@ -4,8 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Review Dashboard</title>
-</head>
-<body>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
 <style>
@@ -82,12 +80,14 @@ input[type=search]{flex:1 1 200px}
 footer{font-size:12.5px;color:var(--muted)}
 @media (max-width:560px){.bar{grid-template-columns:minmax(0,120px) 1fr 30px}.rv{grid-template-columns:1fr}.count{margin-left:0}}
 </style>
+</head>
+<body>
 
 <div class="wrap">
 <header>
   <span class="eyebrow">Anveshan · D2C · Judge.me</span>
   <h1>Review Dashboard</h1>
-  <p class="sub">All <span class="num" id="total"></span> Judge.me reviews received from <span id="range"></span>, sorted into three buckets. <span class="num" id="newc"></span> arrived since the last refresh on 27 Dec (08:53) and are tagged New. Highly critical means food safety, purity, non-delivery, churn or abuse. Moderate means a fixable service or quality gripe. Generic means no actionable complaint.</p>
+  <p class="sub">All <span class="num" id="total"></span> Judge.me reviews received from <span id="range"></span>, sorted into three buckets. <span class="num" id="newc"></span> arrived since the last refresh on 28 Dec (08:53) and are tagged New. Highly critical means food safety, purity, non-delivery, churn or abuse. Moderate means a fixable service or quality gripe. Generic means no actionable complaint.</p>
 </header>
 
 <section class="buckets" id="buckets"></section>
@@ -118,11 +118,13 @@ footer{font-size:12.5px;color:var(--muted)}
   <div class="list" id="list"></div>
 </section>
 
-<footer>Source: Judge.me review notifications, Sep 15 – Dec 27, 2026 (last refreshed 28 Dec 2026). Customer names are shortened to initials and order numbers are removed. "Picked up" means the CX team replied internally on the review. Review text is cut where Judge.me's email preview cuts it. Classification by Claude from the review text and rating.</footer>
+<footer>Source: Judge.me review notifications, Sep 15 – Dec 28, 2026 (last refreshed 29 Dec 2026). Customer names are shortened to initials and order numbers are removed. "Picked up" means the CX team replied internally on the review. Review text is cut where Judge.me's email preview cuts it. Classification by Claude from the review text and rating.</footer>
 </div>
 
 <script>
-const RAW = [["2026-12-27T03:47:30Z","P. B.",1,"A2 Desi Cow Ghee","","Very good — Excellent smell","G","Positive text, low star (mis-tap)","",0,1],
+const RAW = [["2026-12-28T08:43:57Z","D. K.",1,"High Protein Atta","","Helpful in diabetes","G","Positive text, low star (mis-tap)","",0,1],
+["2026-12-28T08:36:52Z","M. O.",3,"Ghee Kaju Mysore Pak","","It's very surgery — It contains a lot of suger","M","Product perception (sugar)","",0,1],
+["2026-12-27T03:47:30Z","P. B.",1,"A2 Desi Cow Ghee","","Very good — Excellent smell","G","Positive text, low star (mis-tap)","",0,1],
 ["2026-12-25T21:52:24Z","R.",2,"High Protein Atta","","Atta — Atta is good but quite expensive","M","Price vs value","",0,1],
 ["2026-12-25T12:32:11Z","G.",1,"Cold-Pressed Black Mustard Oil","","साइट वही दिखाता है जिसको बेचना है","M","Other / unclear complaint","",0,1],
 ["2026-12-24T18:21:04Z","Y. G.",1,"High Protein Atta","","Not happy with company — The company delivered products with a very short remaining shelf life due to…","H","Old stock / freshness","",0,1],
@@ -325,7 +327,7 @@ const RAW = [["2026-12-27T03:47:30Z","P. B.",1,"A2 Desi Cow Ghee","","Very good 
 ["2026-11-19T01:44:06Z","A. C.",1,"A2 Gir Cow Ghee","","Order is not fulfilled and I am still following up for delivery","H","Non-delivery / wrong item","",0,1],
 ["2026-11-18T22:35:13Z","A. B.",1,"A2 Desi Cow Ghee","","Delayed delivery — haven't received the ghee order placed nearly a month ago","H","Non-delivery / wrong item","",0,1],
 ["2026-11-18T18:40:13Z","R.",1,"Khapli Atta 5kg + Khapli Multigrain Atta 5kg — Pack of 2","","Good products but bad customer care and supply chain — returns and connecting with customer care is a tough job","H","Complaint handling failure","",0,1],
-["2026-11-18T15:01:39Z","P. -.",1,"Khapli Multigrain Atta","","Like an oasis in a desert — family loved it, will now order on a regular basis","G","Positive text, low star (mis-tap)","",0,1],
+["2026-11-18T15:01:39Z","P.",1,"Khapli Multigrain Atta","","Like an oasis in a desert — family loved it, will now order on a regular basis","G","Positive text, low star (mis-tap)","",0,1],
 ["2026-11-18T14:37:33Z","N.",1,"Bilona-Churned Desi Buffalo Ghee","","Not good — feels like ₹500/kg ghee","M","Price vs value","",0,1],
 ["2026-11-18T14:24:14Z","N. S.",2,"Khapli Multigrain Atta 5kg — Pack of 2","","Multigrain atta 5 kg packet delivered damaged and the 275 g honey was missing","H","Non-delivery / wrong item","",0,1],
 ["2026-11-18T11:21:17Z","T. M.",1,"A2 Desi Cow Ghee","","","G","No comment","",0,1],
@@ -674,7 +676,7 @@ const RAW = [["2026-12-27T03:47:30Z","P. B.",1,"A2 Desi Cow Ghee","","Very good 
 ["2026-09-16T15:53:36Z","A. K.",2,"A2 Desi Cow Ghee","","2nd refill of cow ghee — the most recent one was not good","M","Batch inconsistency (repeat buyer)","",0,1],
 ["2026-09-15T14:25:02Z","K. J.",2,"Cold-Pressed Groundnut Oil","","One bottle was leaking","M","Packaging","",0,1],
 ["2026-09-15T12:49:57Z","S. A.",1,"Wild Forest Honey","","Very good product, very nice, I am very happy","G","Positive text, low star (mis-tap)","",0,1]];
-const NEW = "2026-12-25T21:52:24Z";
+const NEW = "2026-12-27T03:47:30Z";
 const B = {H:{name:"Highly critical",cls:"crit"},M:{name:"Moderate",cls:"mod"},G:{name:"Generic",cls:"gen"}};
 const R = RAW.map(r=>({ts:r[0],name:r[1],stars:r[2],product:r[3],order:r[4],text:r[5],b:r[6],theme:r[7],thread:r[8],picked:!!r[9],verified:!!r[10]}));
 const fmt = ts => new Date(ts).toLocaleDateString("en-IN",{day:"numeric",month:"short",timeZone:"Asia/Kolkata"});
